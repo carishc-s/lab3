@@ -6,7 +6,7 @@ import java.util.Scanner;
 
 public class ConsoleApp {
 
-    private static final String EXIT_COMMAND = "exit";
+    private final String EXIT_COMMAND = "exit";
 
     private final StatisticsService statisticsService;
     public ConsoleApp(StatisticsService statisticsService) {

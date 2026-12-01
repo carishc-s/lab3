@@ -4,8 +4,8 @@ import java.util.Map;
 
 public class StatisticsService {
 
-    private static final int MIN_FLOOR = 1;
-    private static final int MAX_FLOOR = 5;
+    private final int MIN_FLOOR = 1;
+    private final int MAX_FLOOR = 5;
 
 
     public void calculateAndPrintStatistics(List<AddressRecord> records) {
